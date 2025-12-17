@@ -5,3 +5,11 @@ cache/
 broadcast/
 .env.local
 .DS_Store
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Node
+node_modules/
+.env
