@@ -1,0 +1,7 @@
+node_modules/
+.env
+out/
+cache/
+broadcast/
+.env.local
+.DS_Store
